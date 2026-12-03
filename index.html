@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Londrina+Shadow&family=Londrina+Solid:wght@900&display=swap" rel="stylesheet">
+    <title>Game Player Movement</title>
+</head>
+<body>
+    <div
+    <h1>Player Movement</h1>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="800" height="500"></canvas>
+        <section class="showcase">
+            <video src="..\challenge pertemuan 2\Video\Coin falling.mp4" autoplay muted loop></video>
+            <div class="mask">
+                <h2 class="title">Get COiN</h2>
+            </div>
+            <h2 class="title title-outline" aria-hidden="true">Get COiN</h2>
+            <p class="hint">Press the button to start.</p>
+        </section>
+        <h3 class="game-over">
+            Game Over!
+        </h3>
+        <h3 class="win-text">
+            You Win!
+        </h3>
+        <div class="end-actions">
+            <button id="restartBtn">Restart</button>
+            <button id="backToStart">Back</button>
+        </div>
+        <button id="startBtn">Start</button>
+        <audio id="coinSound" src="..\challenge pertemuan 2\audio\CoinSOund.mp3"></audio>
+        <audio id="loseSound" src="..\challenge pertemuan 2\audio\loseSound.mp3"></audio>
+        <audio id="winSound" src="..\challenge pertemuan 2\audio\winSOund.mp3"></audio>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
